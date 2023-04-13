@@ -22,4 +22,9 @@ In assign shift module listed sifts are assign here.
 From attendance list attendance are taken from the attendance endpoint machines and show in a filtered way.
 ### My attendance
 Individual users are view here their attendances summery and can make flowed actions
-* 
+* Absent Application
+* Delay/Late Application
+### Absent Application
+In absent application section an accessed user can view, accept and reject a user application
+### Late/delay Application 
+In Late/delay application section an accessed user can view, accept and reject a user application
