@@ -8,3 +8,10 @@ A crud page which maintained for departments. All departments and designations a
 ## Designation
 Designation Created Under departments. Multiple designation can be created under one department
 # Features
+## Employee List
+All employee listed here category wise (eg. probational, permanent, retired, terminated).Crud operation can be done here.
+## Employee Bill
+Employee bills like TA/DA, Tiffin, Mobile/internet allowance are listed and maintained here.
+## Employee Shift
+All Employee shifts crud operation here. Where need to mention entry time, late time, out time, over time 
+ 
