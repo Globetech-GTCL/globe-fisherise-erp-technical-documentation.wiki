@@ -8,10 +8,18 @@ A crud page which maintained for departments. All departments and designations a
 ## Designation
 Designation Created Under departments. Multiple designation can be created under one department
 # Features
-## Employee List
+## Employee
+### Employee List
 All employee listed here category wise (eg. probational, permanent, retired, terminated).Crud operation can be done here.
-## Employee Bill
+### Employee Bill
 Employee bills like TA/DA, Tiffin, Mobile/internet allowance are listed and maintained here.
-## Employee Shift
+### Employee Shift
 All Employee shifts crud operation here. Where need to mention entry time, late time, out time, over time 
- 
+### Assign Shift
+In assign shift module listed sifts are assign here.
+## Attendance
+### Attendance list
+From attendance list attendance are taken from the attendance endpoint machines and show in a filtered way.
+### My attendance
+Individual users are view here their attendances summery and can make flowed actions
+* 
