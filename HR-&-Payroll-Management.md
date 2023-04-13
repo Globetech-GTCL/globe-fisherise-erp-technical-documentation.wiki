@@ -65,3 +65,9 @@ An admin can create bonus with disburse date with category of
 * performance
 * Donation
 * Other
+## Worker Performance
+In this section a user performance can be recorded
+## Notice Management
+If there any notice/announcement for employees then this could be maintained in this module
+## Holiday Management
+At this section holiday can be managed and effective for employee attendance 
