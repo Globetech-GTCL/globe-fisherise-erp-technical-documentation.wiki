@@ -59,3 +59,9 @@ Provident fund added for applicable users and there some inputs to make a packag
 * Detention Month
 * Detention amount percentage
 * Detention completion bonus percentage
+### Bonus/Additions
+An admin can create bonus with disburse date with category of 
+* Festival
+* performance
+* Donation
+* Other
