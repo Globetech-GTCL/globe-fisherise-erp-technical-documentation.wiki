@@ -72,6 +72,8 @@ If there any notice/announcement for employees then this could be maintained in 
 ## Holiday Management
 At this section holiday can be managed and effective for employee attendance 
 # Collaboration Diagram 
+![image](https://user-images.githubusercontent.com/96407849/232286240-ccc98e96-77f1-452c-aa89-161edcdf6a4a.png)
+
 # Route end points
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
