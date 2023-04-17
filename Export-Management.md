@@ -15,6 +15,7 @@ This module represents creating sales contract. For creating a sales contract Im
 * Grade
 * Advising Bank
 * Importer Bank
+
 After creating a sales contract the created sales contact will be shown in Sales Contract List 
 ## Sales Contract List
 ## Commercial List
