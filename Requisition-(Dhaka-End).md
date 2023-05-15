@@ -102,6 +102,9 @@ Imperfect Requisition with having a remark for this imperfect and a sample or a 
 
 ![Dhaka Requisition,DO and Product Receiving _page-0001](https://user-images.githubusercontent.com/51045712/230829458-620b14c5-e1a2-4721-af27-cd83ebb07401.jpg)
 
+Imperfect process : 
+![image](https://github.com/Globetech-GTCL/globe-fisherise-erp-technical-documentation/assets/51045712/5fae46cf-271b-4773-893f-b4e3276e855c)
+
 
 # Collaboration  Diagram 
 
